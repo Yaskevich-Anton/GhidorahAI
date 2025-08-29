@@ -1,0 +1,10 @@
+venv/
+.env
+creds.json
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.idea/
+*.patch
+.DS_Store

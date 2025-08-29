@@ -1,0 +1,46 @@
+# --- Core Environment ---
+python-dotenv
+pydantic
+pydantic-settings
+typing-extensions
+
+# --- Networking & Parsing ---
+requests
+beautifulsoup4
+aiohttp
+
+# --- Email ---
+imaplib2
+email-validator
+
+# --- Telegram Bot ---
+python-telegram-bot
+
+# --- OpenAI / LangChain ---
+openai
+langchain
+langchain-openai
+langchain-google-genai
+
+# --- Hugging Face / PyTorch (optional, used if needed) ---
+transformers
+torch
+accelerate
+
+# --- Google API Client ---
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-core
+protobuf
+
+# --- Browser Automation ---
+browser-use
+
+# --- Logging ---
+loguru
+
+# --- APScheduler ---
+apscheduler
+
